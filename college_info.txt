@@ -1,0 +1,82 @@
+================================================================
+COLLEGE & DEPARTMENT INFORMATION DATABASE
+Government Postgraduate College, Haripur
+Department of Computer Science
+================================================================
+
+1. GENERAL COLLEGE INFORMATION
+----------------------------------------------------------------
+College Name: Government Postgraduate College, Haripur
+Location: Haripur, Khyber Pakhtunkhwa, Pakistan
+Type: Public Sector Postgraduate College
+Affiliation: Affiliated with the University of Haripur / Hazara University guidelines (as per BS & Postgraduate programs)
+College Timings: Monday to Friday, 8:30 AM to 2:30 PM
+Weekend: Saturday and Sunday are off (except special exams or extra lab sessions)
+Summer Break & Winter Break: Follows the official Khyber Pakhtunkhwa Higher Education Department academic calendar.
+Official Student Notices: Displayed on the main Admin Block notice board and the Computer Science Department notice board.
+
+2. DEPARTMENT OF COMPUTER SCIENCE
+----------------------------------------------------------------
+Department Name: Department of Computer Science
+Programs Offered: BS Computer Science (4-Year, 8 Semesters), Intermediate (ICS)
+Head of Department (HOD) Office: Academic Block, 1st Floor (Computer Science Wing)
+Department Coordinator Office: Ground Floor, near Computer Lab 1
+Department Email: cs.dept@gpgcharipur.edu.pk (update with official email if needed)
+Core Subjects Covered: Programming Fundamentals, Object-Oriented Programming (OOP), Data Structures & Algorithms, Database Systems, Operating Systems, Computer Networks, Software Engineering, Artificial Intelligence, Machine Learning, Cybersecurity, Web Engineering, and Final Year Project (FYP).
+Student Societies: ITBUD (IT Society) — organizes coding competitions, tech workshops, seminars, and project exhibitions.
+
+3. ADMISSIONS & ELIGIBILITY
+----------------------------------------------------------------
+Admission Schedule: Admissions for Fall Semester usually open in August/September after Intermediate (HSSC) results are announced.
+Eligibility for BS Computer Science:
+- FSc (Pre-Engineering), FSc (Pre-Medical with additional math as per HEC/university policy), ICS, or equivalent qualification.
+- Minimum 50% marks in Intermediate (HSSC).
+How to Apply:
+- Collect the admission form from the Admin Office or download it from the college admission portal.
+- Attach attested copies of: Matric Certificate & DMC, FSc/ICS Certificate & DMC, CNIC/Form-B, Father/Guardian CNIC, Character Certificate, Domicile, and 4 passport-size photographs.
+- Submit the complete file to the Admission Committee before the closing date.
+Merit List: Merit lists are displayed on the main notice board after the application deadline. Selected students must deposit their fee within the given days to confirm their seat.
+
+4. FEE STRUCTURE & CHALLAN POLICY
+----------------------------------------------------------------
+Fee Payment Method: Semester fee challans are issued by the Accounts Office / Student Portal and must be deposited at the designated bank branch (e.g., Bank of Khyber / National Bank of Pakistan).
+Fee Deadline: Semester fees are due within the first 2 weeks of the start of each semester.
+Late Fee Fine: A late fee fine is applied after the due date as per college rules.
+Clearance Slip: After paying the fee, submit the college copy of the paid challan to the Accounts Office and keep the student copy safely for exam roll number slips.
+Installments / Fee Concession: Deserving and financially needy students can apply for a fee concession or installment plan through the Student Financial Aid Committee with proper income documentation.
+
+5. EXAMINATIONS, ATTENDANCE & GRADING
+----------------------------------------------------------------
+Attendance Requirement: Minimum 75% attendance is mandatory in every theory and lab course to sit in the Final Term Examination.
+Short Attendance: Students with less than 75% attendance may be barred from taking the final exam for that subject.
+Exams per Semester:
+- Mid-Term Exam: Held in the 8th or 9th week of the semester (usually 30% weightage).
+- Assignments, Quizzes & Presentations / Lab Work: Continuous assessment throughout the semester (usually 20% weightage).
+- Final-Term Exam: Held in the 16th to 18th week of the semester (usually 50% weightage).
+Roll Number Slips: Issued 1 week before the final exams upon clearance of all semester dues and attendance verification.
+Assignments & Viva: Lab assignments and practical vivas are conducted by the respective course instructors inside the Computer Labs.
+
+6. FINAL YEAR PROJECT (FYP) GUIDELINES
+----------------------------------------------------------------
+Eligibility: Students in the 7th and 8th semesters of BS Computer Science.
+Group Size: Usually 2 to 3 students per project group.
+Proposal Submission: Groups must submit their FYP proposal to the FYP Committee in the 7th semester for approval.
+Documentation Standard: Thesis and project documentation must strictly follow Higher Education Commission (HEC) formatting guidelines (Introduction, Literature Review, Methodology, Implementation, Testing, Results & Conclusion).
+Defense Schedule: Proposal defense in Semester 7; Final implementation defense and viva in Semester 8 before internal and external examiners.
+
+7. COMPUTER LABS & TECHNICAL FACILITIES
+----------------------------------------------------------------
+Number of Labs: Multiple dedicated computer labs equipped with desktop PCs, high-speed internet (for research/practicals), projectors, and backup power.
+Lab Timings: Monday to Friday, 8:30 AM to 2:30 PM.
+Software Installed: Python, VS Code, C/C++ compilers, MySQL, Cisco Packet Tracer, Linux/Kali virtual environments (for networking & security labs), and Microsoft Office.
+Lab Rules:
+- No food or drinks are allowed inside the computer labs.
+- Students must turn off PCs properly after practical sessions.
+- Any hardware damage must be reported immediately to the Lab In-Charge.
+- USB drives should be scanned before use to prevent malware.
+
+8. LIBRARY & STUDY RESOURCES
+----------------------------------------------------------------
+Location: Main Campus, Ground Floor
+Library Timings:
+
